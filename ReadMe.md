@@ -67,3 +67,11 @@ MC-b173-Registry-Cpp/
 ├── CMakeLists.txt
 ├── LICENSE
 └── README.md
+```
+
+## 4- How to Build
+```
+cmake -S . -B build -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+ctest --test-dir build --output-on-failure -V
+```
