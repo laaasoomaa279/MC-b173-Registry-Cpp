@@ -23,20 +23,20 @@ This Module is an isolated and closed module, and has **zero third-party librari
 ## 2. Screenshots
 
 ### C11 ABI, Exhaustive Data & Adversarial Matrix Tests
-![C11 ABI & Unit Tests Summary](Screenshots/pic1.png)
+![C11 ABI & Unit Tests Summary](Screenshots/pc1.png)
 
 ### Literal Block & Item Profile Cards (`test_inspect`)
-![Block Profile Cards - Part 1](Screenshots/pic2.png)
+![Block Profile Cards - Part 1](Screenshots/pc2.png)
 
-![Block & Item Profile Cards - Part 2](Screenshots/pic3.png)
+![Block & Item Profile Cards - Part 2](Screenshots/pc3.png)
 
 ### Reverse Recipe Lookup & Round-Trip Crafting Matrices
-![Reverse Recipe Lookup](Screenshots/pic4.png)
+![Reverse Recipe Lookup](Screenshots/pc4.png)
 
 ### Multi-State Blocks & Mining Break-Ticks Matrix
-![Cake & Snow Layer State Matrices](Screenshots/pic5.png)
+![Cake & Snow Layer State Matrices](Screenshots/pc5.png)
 
-![Break Ticks Matrix](Screenshots/pic6.png)
+![Break Ticks Matrix](Screenshots/pc6.png)
 
 > **NOTE:** This project is an independent "clean-room" reconstruction and does not include any copyrighted assets belonging to Mojang Studios or Microsoft
 
